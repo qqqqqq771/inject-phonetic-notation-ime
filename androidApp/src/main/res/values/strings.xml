@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KMP 拼音</string>
+    <string name="ime_name">KMP 拼音输入法</string>
+    <string name="subtype_zh">中文（拼音 26 键）</string>
+</resources>

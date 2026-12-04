@@ -1,0 +1,7 @@
+; Exports of the TSF in-proc COM server (Kotlin/Native does not dllexport @CName functions on mingw).
+EXPORTS
+    DllCanUnloadNow PRIVATE
+    DllGetClassObject PRIVATE
+    DllRegisterServer PRIVATE
+    DllUnregisterServer PRIVATE
+    KmpPinyinIme_symbols

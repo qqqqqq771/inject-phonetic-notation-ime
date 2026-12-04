@@ -1,0 +1,9 @@
+# Text Services Framework (msctf.h) bindings in C-interface form (struct + lpVtbl),
+# used to implement and consume TSF COM interfaces from Kotlin/Native.
+# Declarations from windows.h & friends are reused from platform.windows.
+package = tsf
+headers = msctf.h
+headerFilter = msctf.h textstor.h ctfutb.h comcat.h inputscope.h
+compilerOpts = -DUNICODE -DWINVER=0x0601 -D_WIN32_WINNT=0x0601 -DWINAPI_FAMILY=3 \
+    -Wno-incompatible-pointer-types -Wno-deprecated-declarations
+linkerOpts = -lole32 -loleaut32 -luuid -luser32 -lgdi32 -ladvapi32
